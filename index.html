@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Candy ❤️ - Jorge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Corazones flotantes de fondo -->
+    <div class="hearts-background">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Pantalla de inicio -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-content">
+            <h1 class="glowing-text">Para ti, mi amor </h1>
+            <p class="subtitle">Con todo mi amor, Jorge</p>
+            <div class="heart-icon">❤️</div>
+            <button class="enter-btn" onclick="enterSite()">Abrir</button>
+        </div>
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="main-content" id="mainContent">
+        <!-- Sección de la canción -->
+        <section class="song-section">
+            <div class="song-container">
+                <div class="vinyl-record">
+                    <div class="vinyl-shine"></div>
+                    <div class="vinyl-label">♪</div>
+                </div>
+                <h2 class="song-title">Nuestra Canción la que simpre te dedicare una y mil veces❤️</h2>
+                <a href="https://open.spotify.com/track/5HPx3xdfhkIP7NijtSP9Qw?si=QH-45lVDTEajpU3_h62nzg" 
+                   target="_blank" 
+                   class="spotify-btn">
+                    <span class="spotify-icon">▶</span> Escuchar en Spotify
+                </a>
+            </div>
+        </section>
+
+        <!-- Poema -->
+        <section class="poem-section">
+            <div class="poem-container">
+                <div class="poem-decoration">✨</div>
+                <h2 class="poem-title">Para la mujer que ilumina mis días</h2>
+                <div class="poem-text">
+                    <p>Candy, mi amor, mi refugio, mi hogar,</p>
+                    <p>Eres la luz que ilumina mi despertar,</p>
+                    <p>En cada sonrisa tuya encuentro la paz,</p>
+                    <p>Y en tus ojos veo todo lo que anhelo y más.</p>
+                    <br>
+                    <p>Desde el primer momento supe que eras tú,</p>
+                    <p>La dueña de mi corazón, mi cielo azul,</p>
+                    <p>Cada instante a tu lado es un regalo,</p>
+                    <p>Eres mi sueño cumplido, mi destino amado.</p>
+                    <br>
+                    <p>Tu risa es música que alegra mi existir,</p>
+                    <p>Tu amor es la razón de mi vivir,</p>
+                    <p>Quiero estar contigo en cada amanecer,</p>
+                    <p>Y amarte más cada día hasta envejecer.</p>
+                    <br>
+                    <p>Este 14 de febrero y todos los que vendrán,</p>
+                    <p>Te prometo que mis brazos siempre te esperarán,</p>
+                    <p>Porque eres mi todo, mi razón de ser,</p>
+                    <p>Mi niña hermosa, te amaré hasta el atardecer.</p>
+                    <br>
+                    <p class="signature">Con todo mi amor, Jorge ❤️</p>
+                </div>
+                <div class="poem-decoration bottom">✨</div>
+            </div>
+        </section>
+
+        <!-- Galería de fotos -->
+        <section class="gallery-section">
+            <h2 class="gallery-title">Nuestros Momentos</h2>
+            <div class="gallery-grid">
+                <div class="photo-card" data-index="1">
+                    <div class="photo-frame">
+                        <img src="1.jpeg" alt="Nosotros 1">
+                        <div class="photo-overlay">
+                            <span class="photo-number">1</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-index="2">
+                    <div class="photo-frame">
+                        <img src="2.jpeg" alt="Nosotros 2">
+                        <div class="photo-overlay">
+                            <span class="photo-number">2</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-index="3">
+                    <div class="photo-frame">
+                        <img src="3.jpeg" alt="Nosotros 3">
+                        <div class="photo-overlay">
+                            <span class="photo-number">3</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-index="4">
+                    <div class="photo-frame">
+                        <img src="4.jpeg" alt="Nosotros 4">
+                        <div class="photo-overlay">
+                            <span class="photo-number">4</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-index="5">
+                    <div class="photo-frame">
+                        <img src="5.jpeg" alt="Nosotros 5">
+                        <div class="photo-overlay">
+                            <span class="photo-number">5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-index="6">
+                    <div class="photo-frame">
+                        <img src="6.jpeg" alt="Nosotros 6">
+                        <div class="photo-overlay">
+                            <span class="photo-number">6</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-index="7">
+                    <div class="photo-frame">
+                        <img src="7.jpeg" alt="Nosotros 7">
+                        <div class="photo-overlay">
+                            <span class="photo-number">7</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="photo-card" data-index="8">
+                    <div class="photo-frame">
+                        <img src="8.jpeg" alt="Nosotros 8">
+                        <div class="photo-overlay">
+                            <span class="photo-number">8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal para ver fotos en grande -->
+        <div class="modal" id="photoModal">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImg">
+            <div class="modal-caption" id="modalCaption"></div>
+        </div>
+
+        <!-- Mensaje final -->
+        <section class="final-message">
+            <div class="message-container">
+                <h2 class="final-title">Te amo, mi Princesa 👸</h2>
+                <p class="final-text">Gracias por ser mi compañera, mi amor y mi todo. Este es solo un pequeño detalle para demostrarte lo mucho que significas para mí. Feliz 14 de Febrero, mi amor ❤️</p>
+                <div class="hearts-animation">
+                    <span class="heart-emoji">💕</span>
+                    <span class="heart-emoji">💖</span>
+                    <span class="heart-emoji">💝</span>
+                    <span class="heart-emoji">💗</span>
+                    <span class="heart-emoji">💕</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
